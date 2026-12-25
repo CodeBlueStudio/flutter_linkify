@@ -13,7 +13,7 @@ dependencies:
     sdk: flutter
   linkify:
     git:
-      url: 'https://github.com/MilosKarakas/linkify.git'
+      url: 'https://github.com/CodeBlueStudio/linkify.git'
 
 dev_dependencies:
   pedantic: ^1.11.0
